@@ -1,0 +1,9 @@
+Timestamp,Participant,Scenario,Decision,Confidence
+2026-07-16 16:16:03.727864,P001,Medical Emergency,Repair,50
+2026-07-16 17:50:10.303680,1998,Power Failure,Repair,50
+2026-07-16 17:50:14.565833,1998,Oxygen Leak detected,Repair,50
+2026-07-16 17:50:19.571891,1998,Communication Lost,Repair,50
+2026-07-16 17:50:22.066414,1998,Power Failure,Repair,50
+2026-07-16 23:52:11,0001,Oxygen Leak,Repair,99,27.95,Correct
+2026-07-17 00:13:24,0002,Communication Lost,Repair,50,33.32,Incorrect
+2026-07-17 00:13:30,0002,Communication Lost,Call Mission Control,50,39.01,Correct
